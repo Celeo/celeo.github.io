@@ -3,6 +3,7 @@ title: 2026 Tech in Review
 date: 2026-12-12 12:24:38
 tags:
 - programming
+- llm
 ---
 
 Tech I used in 2026 and my thoughts about them.
