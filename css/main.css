@@ -28,7 +28,7 @@
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --body-bg-color: #282828;
+    --body-bg-color: #031e29;
     --content-bg-color: #333;
     --card-bg-color: #555;
     --text-color: #ccc;
@@ -226,7 +226,7 @@ body {
   box-sizing: border-box;
   color: var(--text-color);
   font-family: Lato, 'PingFang SC', 'Microsoft YaHei', sans-serif;
-  font-size: 1em;
+  font-size: 1.125em;
   line-height: 2;
   min-height: 100%;
   position: relative;
@@ -1168,7 +1168,7 @@ pre code {
   vertical-align: middle;
 }
 .links-of-author a::before {
-  background: #8fac63;
+  background: #6ff538;
   display: inline-block;
   margin-right: 3px;
   transform: translateY(-2px);
@@ -2513,4 +2513,7 @@ header.header {
   .sidebar-active .footer-fixed {
     left: 320px;
   }
+}
+.sidebar {
+  background: #021219;
 }
